@@ -1,5 +1,3 @@
-## Dealing With Email Composing Results
-
 To handle the email composing results, provide a closure as argument to the `result` optional parameter. The closure's argument is a `Result<EmailComposerResult, Error>` value. See the discussion about the ``EmailComposerResult`` symbol for more information about the possible values on success.
 
 Here is an example of determining the result:
