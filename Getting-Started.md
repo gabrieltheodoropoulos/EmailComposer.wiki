@@ -1,5 +1,3 @@
-## Getting Started
-
 The simplest way to use EmailComposer is demonstrated in the following code example:
 
 ```swift
